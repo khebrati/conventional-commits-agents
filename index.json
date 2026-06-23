@@ -1,0 +1,8 @@
+{
+  "skills": [
+    {
+      "name": "conventional-commits",
+      "files": ["skills/conventional-commits/SKILL.md"]
+    }
+  ]
+}
